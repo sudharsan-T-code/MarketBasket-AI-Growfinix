@@ -1,0 +1,31 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and environment files
+.env
+.streamlit/secrets.toml
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Original dataset - download separately from UCI
+data/raw/*
+!data/raw/.gitkeep
+
+# Large intermediate processing files
+data/processed/cleaned_transactions.csv
+data/processed/transaction_matrix.npz
+
+# Temporary files
+*.tmp
+*.log

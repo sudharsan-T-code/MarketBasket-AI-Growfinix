@@ -1,0 +1,15 @@
+{
+    "total_transactions": 19960,
+    "unique_products": 3922,
+    "matrix_shape": [
+        19960,
+        3922
+    ],
+    "nonzero_entries": 519602,
+    "matrix_density": 0.006637,
+    "average_items_per_transaction": 26.03,
+    "median_items_per_transaction": 15.0,
+    "minimum_items_per_transaction": 1,
+    "maximum_items_per_transaction": 1110,
+    "sparse_matrix_format": "csr"
+}

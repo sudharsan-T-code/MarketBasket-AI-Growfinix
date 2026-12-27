@@ -1,0 +1,16 @@
+{
+    "algorithm": "Apriori",
+    "minimum_support": 0.01,
+    "minimum_confidence": 0.3,
+    "maximum_itemset_length": 3,
+    "transactions_analyzed": 19960,
+    "original_products": 3922,
+    "products_after_support_filter": 815,
+    "frequent_itemsets_discovered": 2001,
+    "frequent_single_itemsets": 815,
+    "frequent_pairs": 917,
+    "frequent_triplets": 269,
+    "association_rules_generated": 1767,
+    "positive_lift_rules": 1767,
+    "highest_lift": 79.5188
+}

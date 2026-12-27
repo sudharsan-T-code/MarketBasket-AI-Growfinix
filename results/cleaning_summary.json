@@ -1,0 +1,16 @@
+{
+    "project": "MarketBasket AI",
+    "original_records": 541909,
+    "exact_duplicates_removed": 5268,
+    "cancelled_invoice_rows_removed": 9251,
+    "invalid_quantity_rows_removed": 1336,
+    "invalid_price_rows_removed": 1176,
+    "invalid_description_rows_removed": 0,
+    "repeated_invoice_product_rows_combined": 5276,
+    "final_cleaned_records": 519602,
+    "unique_transactions": 19960,
+    "unique_products": 3922,
+    "unique_countries": 38,
+    "missing_customer_ids_retained_as_unneeded_metadata": true,
+    "output_file": "data\\processed\\cleaned_transactions.csv"
+}

@@ -1,0 +1,31 @@
+{
+    "dataset": "UCI Online Retail",
+    "total_records": 541909,
+    "total_columns": 8,
+    "unique_invoices": 25900,
+    "unique_products": 4070,
+    "unique_customers": 4372,
+    "missing_values": {
+        "InvoiceNo": 0,
+        "StockCode": 0,
+        "Description": 1454,
+        "Quantity": 0,
+        "InvoiceDate": 0,
+        "UnitPrice": 0,
+        "CustomerID": 135080,
+        "Country": 0
+    },
+    "duplicate_rows": 5268,
+    "cancelled_invoice_rows": 9288,
+    "cancelled_unique_invoices": 3836,
+    "negative_quantity_rows": 10624,
+    "zero_quantity_rows": 0,
+    "negative_price_rows": 2,
+    "zero_price_rows": 2515,
+    "positive_quantity_rows": 531285,
+    "positive_price_rows": 539392,
+    "date_range": {
+        "start": "2010-12-01 08:26:00",
+        "end": "2011-12-09 12:50:00"
+    }
+}
